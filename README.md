@@ -1,2 +1,2 @@
 # PythonPracticeMiniProject
-a list small python programs, I created while learning python
+A list of small Python programs I created while learning Python
