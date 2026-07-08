@@ -4,7 +4,13 @@
 # --------------------
 import requests
 
-apiKey = "1a0e9d3ce89323c1e03e302c9601ce18"
+import os
+import requests
+
+apiKey = os.getenv("OPENWEATHER_API_KEY")
+
+if not apiKey:
+    raise ValueError("Missing OPENWEATHER_API_KEY environment variable")
 
 
 def weatherApp():
